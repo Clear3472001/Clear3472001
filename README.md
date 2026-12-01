@@ -42,7 +42,7 @@ This portfolio follows a complete end-to-end data engineering lifecycle.
 
 ## Portfolio Roadmap
 
-1. Pediatric Psychiatric ED Source Data
+1. Pediatric Psychiatric ED Source Data 🔗 [View Project](https://github.com/Clear3472001/pediatric-psych-ed-source-data)
 2. Pediatric Psychiatric ED Database Design
 3. Pediatric Psychiatric ED ETL Pipeline
 4. Pediatric Psychiatric ED Data Warehouse
